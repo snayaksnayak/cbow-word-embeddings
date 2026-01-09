@@ -1,2 +1,2 @@
 # cbow-word-embeddings
-Generating word embeddings using CBOW algorithm. 
+Generating Word Embeddings using CBOW algorithm. 
